@@ -2,11 +2,11 @@
 
 Утилита для Windows, которая вводит текст из TXT-файла в выбранное окно по строкам или одним блоком.
 
-**[Скачать BAT](https://github.com/xsnn3244234/TaskSender-Dark-SPAMBOT-/releases/latest/download/TaskSender-Dark.bat)** · [Скачать ZIP](https://github.com/xsnn3244234/TaskSender-Dark-SPAMBOT-/releases/latest/download/TaskSender-Dark.zip)
+**[Скачать ZIP](https://github.com/xsnn3244234/TaskSender-Dark-SPAMBOT-/raw/refs/heads/main/downloads/TaskSender-Dark.zip)** · [Открыть BAT](TaskSender-Dark.bat)
 
 ## Запуск без установки
 
-Скачайте `TaskSender-Dark.bat` и запустите двойным щелчком. Если скачали ZIP, сначала распакуйте архив. **Устанавливать Python или сам TaskSender не нужно.**
+Распакуйте ZIP и дважды щёлкните по `TaskSender-Dark.bat`. **Устанавливать Python или сам TaskSender не нужно.**
 
 Windows 10/11 · Windows PowerShell 5.1 · .NET Framework 4.8
 
